@@ -146,5 +146,14 @@ https://ms-pedidos-vgle.onrender.com
 
 ![Base de datos en Neon](./evidencias/tabla-neon.png)
 
+## 10. Evidencias ya desplegada
+### Listar pedidos
+![img.png](evidencias/listar.png)
+### Buscar por ID
+![img.png](evidencias/find.png)
+### Actualizar estado
+![img.png](evidencias/update.png)
+### Eliminar pedido
+![img.png](evidencias/delete.png)
 ### Servicio desplegado en Render
-
+![img.png](evidencias/deploy.png)
