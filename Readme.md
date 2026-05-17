@@ -111,7 +111,7 @@ Operaciones disponibles:
 ## 8. URL del servicio desplegado
 
 ```
-https://ms-pedidos-xxxx.onrender.com
+https://ms-pedidos-vgle.onrender.com
 ```
 
 ---
